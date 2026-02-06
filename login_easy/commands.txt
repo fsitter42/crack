@@ -1,0 +1,15 @@
+objdump -s login
+
+objdump -d login
+
+	/*find memoryarea of jne (122a 75 11 jne)*/
+	
+cp login login_cracked
+	
+hexedit
+	login_cracked
+	/*set jne to je on memory area (122a 74 11 je)*/
+
+
+
+
